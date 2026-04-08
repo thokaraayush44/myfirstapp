@@ -1,0 +1,355 @@
+/* import a clean sans-serif for the About page */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* small page-specific tweaks (kept separate for clarity) */
+.hero {
+  text-align: center
+}
+
+/* animations */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0
+  }
+  to {
+    opacity: 1
+  }
+}
+
+/* apply on mount */
+.enter {
+  animation: fadeUp 480ms ease both;
+}
+
+.hero.enter {
+  animation-duration: 640ms
+}
+
+.section.enter {
+  animation-duration: 480ms
+}
+
+/* stagger cards inside projects */
+.projects .card {
+  opacity: 0;
+  transform: translateY(12px);
+}
+
+.projects.enter .card {
+  animation: fadeUp 420ms ease both;
+}
+
+.projects.enter .card:nth-child(1) {
+  animation-delay: 0ms
+}
+
+.projects.enter .card:nth-child(2) {
+  animation-delay: 80ms
+}
+
+.projects.enter .card:nth-child(3) {
+  animation-delay: 160ms
+}
+
+.projects.enter .card:nth-child(4) {
+  animation-delay: 240ms
+}
+
+.projects.enter .card:nth-child(5) {
+  animation-delay: 320ms
+}
+
+.projects.enter .card:nth-child(6) {
+  animation-delay: 400ms
+}
+
+/* About page specific font */
+.about {
+  font-family: 'Poppins', Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* About Page - Specialties Grid */
+.about-heading {
+  color: #764ba2;
+  font-size: 1.8rem;
+  margin-bottom: 40px;
+  font-weight: 700;
+}
+
+.specialties-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-top: 60px;
+}
+
+.specialty-card {
+  background: #f8f9fa;
+  padding: 30px;
+  border-radius: 12px;
+  border-left: 4px solid #764ba2;
+  transition: all 0.3s ease;
+}
+
+.specialty-card:hover {
+  box-shadow: 0 8px 20px rgba(118, 75, 162, 0.15);
+  transform: translateY(-4px);
+}
+
+.specialty-icon {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.specialty-card h4 {
+  color: #764ba2;
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.specialty-card p {
+  color: #666;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+/* Skills Page - Enhanced */
+.section-subtitle {
+  color: #764ba2;
+  font-size: 1.5rem;
+  margin: -10px 0 30px 0;
+  font-weight: 600;
+}
+
+.category-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.category-icon {
+  font-size: 1.8rem;
+}
+
+.category-header h3 {
+  color: #764ba2;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.skill-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1px solid #f0f0f0;
+  margin: 8px 0;
+}
+
+.skill-name {
+  font-weight: 500;
+  color: #2c3e50;
+}
+
+.skill-level {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+/* Projects Page - Enhanced */
+.project-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.project-icon {
+  font-size: 2rem;
+}
+
+.project-status {
+  background: #667eea;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.project-demo-link {
+  color: #764ba2;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.9rem;
+  opacity: 0.7;
+  margin-left: 20px;
+}
+
+.projects-footer {
+  text-align: center;
+  margin-top: 60px;
+  padding-top: 40px;
+  border-top: 1px solid #eee;
+}
+
+.projects-footer p {
+  color: #666;
+  font-size: 1.05rem;
+}
+
+/* Contact Form Styles */
+.contact-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.contact-info-section h3,
+.contact-form-section h3 {
+  color: #764ba2;
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.contact-info-section p {
+  color: #666;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+.contact-info-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.contact-info-item {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  border-left: 4px solid #764ba2;
+}
+
+.contact-icon {
+  font-size: 2rem;
+  min-width: 50px;
+}
+
+.contact-label {
+  color: #764ba2;
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-bottom: 5px;
+}
+
+.contact-value {
+  color: #2c3e50;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.contact-value:hover {
+  color: #667eea;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  color: #2c3e50;
+  font-weight: 600;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 12px 16px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #764ba2;
+  box-shadow: 0 0 0 3px rgba(118, 75, 162, 0.1);
+}
+
+.success-message {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 600;
+  animation: slideDown 0.5s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile Responsive Contact */
+@media (max-width: 768px) {
+  .contact-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .contact-info-item {
+    flex-direction: column;
+  }
+
+  .specialties-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
